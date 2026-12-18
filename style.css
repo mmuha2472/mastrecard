@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #e5e5e5;
+  font-family: Arial, sans-serif;
+}
+
+.card-container {
+  width: 700px;
+  height: 400px;
+  margin: 100px auto;
+  perspective: 1000px;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 1s ease;
+  cursor: pointer;
+}
+
+.card-container:hover .card {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 35px;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  color: white;
+}
+
+.card-front {
+  background: linear-gradient(
+    135deg,
+    #000000,
+    #171717,
+    #050505
+  );
+
+  padding: 30px;
+}
+
+.logo-1 {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-1 img {
+  width: 70px;
+}
+
+.logo-1 h1 {
+  font-size: 30px;
+}
+
+.logo-2 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.sim {
+  width: 70px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.wifi {
+  width: 60px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.num {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 35px;
+  font-size: 28px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.valid {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.name {
+  margin-top: 25px;
+  font-size: 23px;
+  letter-spacing: 2px;
+}
+
+.bottom-logo {
+  position: absolute;
+  width: 75px;
+  right: 30px;
+  bottom: 25px;
+}
+
+.card-back {
+  background:
+    linear-gradient(
+      150deg,
+      transparent 45%,
+      #252525 46%,
+      #090909 75%
+    ),
+    linear-gradient(
+      120deg,
+      #050505,
+      #202020,
+      #000000
+    );
+
+  transform: rotateY(180deg);
+  padding-top: 20px;
+}
+
+.back-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.black-strip {
+  background: #000;
+  width: 100%;
+  height: 75px;
+  margin-top: 20px;
+}
+
+.signature-title {
+  margin: 12px 20px 6px;
+  font-size: 13px;
+}
+.signature-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 20px;
+}
+
+.signature {
+  width: 70%;
+  height: 65px;
+  background:
+    repeating-linear-gradient(
+      -25deg,
+      #eeeeee,
+      #eeeeee 10px,
+      #dddddd 11px,
+      #eeeeee 20px
+    );
+  border-radius: 3px;
+}
+
+.cvv {
+  background: white;
+  color: black;
+  padding: 15px;
+  font-size: 25px;
+  border-radius: 3px;
+}
+
+.back-description {
+  width: 55%;
+  margin: 45px 20px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.back-logo {
+  position: absolute;
+  width: 140px;
+  right: 25px;
+  bottom: 30px;
+}
+
+@media (max-width: 750px) {
+  .card-container {
+    width: 95%;
+    height: 350px;
+    margin: 50px auto;
+  }
+
+  .num {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+
+  .logo-1 h1 {
+    font-size: 24px;
+  }
+
+  .back-description {
+    font-size: 11px;
+  }
+}
